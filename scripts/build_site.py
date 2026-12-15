@@ -203,11 +203,15 @@ def build_stats(book, info):
     figs = sum(v["stats"]["figures"] for v in info.values())
     tables = sum(v["stats"]["tables"] for v in info.values())
     secs = sum(1 for v in info.values() for s in v["sections"] if s["level"] == 2)
-    return (
+    out = [
         "<span><b>%d</b> 章</span><span><b>%d</b> 节</span><span><b>%.1f</b> 万字</span>"
-        "<span><b>%d</b> 幅插图</span><span><b>%d</b> 张表格</span>"
-        % (len(book["chapters"]), secs, total / 10000, figs, tables)
-    )
+        % (len(book["chapters"]), secs, total / 10000)
+    ]
+    if figs:
+        out.append("<span><b>%d</b> 幅插图</span>" % figs)
+    if tables:
+        out.append("<span><b>%d</b> 张表格</span>" % tables)
+    return "".join(out)
 
 
 def update_region(text, start, end, payload):

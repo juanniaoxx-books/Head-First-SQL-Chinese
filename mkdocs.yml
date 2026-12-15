@@ -73,18 +73,22 @@ not_in_nav: |
 
 # NAV:START
 nav:
-  - 第 1 章　数据和表: chapters/ch01.md
-  - 第 2 章　SELECT 语句: chapters/ch02.md
-  - 第 3 章　DELETE 与 UPDATE: chapters/ch03.md
-  - 第 4 章　聪明的表设计: chapters/ch04.md
-  - 第 5 章　ALTER: chapters/ch05.md
-  - 第 6 章　高级 SELECT: chapters/ch06.md
-  - 第 7 章　多表数据库设计: chapters/ch07.md
-  - 第 8 章　连接与多表操作: chapters/ch08.md
-  - 第 9 章　子查询: chapters/ch09.md
-  - 第 10 章　外连接、自连接与并集: chapters/ch10.md
-  - 第 11 章　约束、视图与事务: chapters/ch11.md
-  - 第 12 章　安全性: chapters/ch12.md
+  - 第1卷　数据、检索与修改:
+      - 第 1 章　数据和表: chapters/ch01.md
+      - 第 2 章　SELECT 语句: chapters/ch02.md
+      - 第 3 章　DELETE 与 UPDATE: chapters/ch03.md
+  - 第2卷　表设计与查询进阶:
+      - 第 4 章　聪明的表设计: chapters/ch04.md
+      - 第 5 章　ALTER: chapters/ch05.md
+      - 第 6 章　高级 SELECT: chapters/ch06.md
+  - 第3卷　多表设计与高级查询:
+      - 第 7 章　多表数据库设计: chapters/ch07.md
+      - 第 8 章　连接与多表操作: chapters/ch08.md
+      - 第 9 章　子查询: chapters/ch09.md
+      - 第 10 章　外连接、自连接与并集: chapters/ch10.md
+  - 第4卷　数据库管理与安全:
+      - 第 11 章　约束、视图与事务: chapters/ch11.md
+      - 第 12 章　安全性: chapters/ch12.md
   - 附录:
       - 术语表: glossary.md
       - 关于本书: about.md
@@ -102,30 +106,14 @@ extra:
       link: contents/
     - text: 章节
       children:
-        - text: 第 1 章　数据和表
+        - text: 第1卷　数据、检索与修改
           link: chapters/ch01/
-        - text: 第 2 章　SELECT 语句
-          link: chapters/ch02/
-        - text: 第 3 章　DELETE 与 UPDATE
-          link: chapters/ch03/
-        - text: 第 4 章　聪明的表设计
+        - text: 第2卷　表设计与查询进阶
           link: chapters/ch04/
-        - text: 第 5 章　ALTER
-          link: chapters/ch05/
-        - text: 第 6 章　高级 SELECT
-          link: chapters/ch06/
-        - text: 第 7 章　多表数据库设计
+        - text: 第3卷　多表设计与高级查询
           link: chapters/ch07/
-        - text: 第 8 章　连接与多表操作
-          link: chapters/ch08/
-        - text: 第 9 章　子查询
-          link: chapters/ch09/
-        - text: 第 10 章　外连接、自连接与并集
-          link: chapters/ch10/
-        - text: 第 11 章　约束、视图与事务
+        - text: 第4卷　数据库管理与安全
           link: chapters/ch11/
-        - text: 第 12 章　安全性
-          link: chapters/ch12/
     - text: 附录
       children:
         - text: 术语表
