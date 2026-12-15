@@ -1,0 +1,12 @@
+.venv/
+site/
+work/
+__pycache__/
+*.pyc
+.DS_Store
+docs/chapters/
+docs/images/
+docs/contents.md
+docs/glossary.md
+Head_First_SQL.pdf
+O'Reilly Head First SQL.pdf

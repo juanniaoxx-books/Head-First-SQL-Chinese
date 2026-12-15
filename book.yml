@@ -1,0 +1,21 @@
+book:
+  title: 深入浅出 SQL
+  en_title: "Head First SQL"
+  edition: 第一版
+  authors: "Lynn Beighley"
+  publisher: O’Reilly, 2007
+  site_url: https://juanniaoxx-books.github.io/Head-First-SQL-Chinese/
+  repo: https://github.com/juanniaoxx-books/Head-First-SQL-Chinese
+chapters:
+  - {num: 1, src: c1.md, zh: 数据和表, en: "Data and Tables"}
+  - {num: 2, src: c2.md, zh: SELECT 语句, en: "The SELECT Statement"}
+  - {num: 3, src: c3.md, zh: DELETE 与 UPDATE, en: "DELETE and UPDATE"}
+  - {num: 4, src: c4.md, zh: 聪明的表设计, en: "Smart Table Design"}
+  - {num: 5, src: c5.md, zh: ALTER, en: "ALTER"}
+  - {num: 6, src: c6.md, zh: 高级 SELECT, en: "Advanced SELECT"}
+  - {num: 7, src: c7.md, zh: 多表数据库设计, en: "Multi-table Database Design"}
+  - {num: 8, src: c8.md, zh: 连接与多表操作, en: "Joins and Multi-table Operations"}
+  - {num: 9, src: c9.md, zh: 子查询, en: "Subqueries"}
+  - {num: 10, src: c10.md, zh: 外连接、自连接与并集, en: "Outer Joins, Self Joins, and Unions"}
+  - {num: 11, src: c11.md, zh: 约束、视图与事务, en: "Constraints, Views, and Transactions"}
+  - {num: 12, src: c12.md, zh: 安全性, en: "Security"}

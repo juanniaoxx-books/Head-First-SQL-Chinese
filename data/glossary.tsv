@@ -1,0 +1,61 @@
+en	zh	note	chapter
+ACID	ACID		11
+alias	别名		8
+atomic	原子性的		1
+backtick	反引号		4
+Cartesian join	笛卡尔连接		8
+child table	子表		7
+commit	提交		11
+composite key	复合键		7
+constraint	约束		7
+containing query	包含查询		9
+CORRELATED	相关		9
+correlated subquery	相关子查询		9
+cross join	交叉连接		8
+data type	数据类型		1
+database	数据库		1
+denormalization	反规范化		1
+dependent column	依赖列		7
+first normal form	第一范式		4
+foreign key	外键		7
+function	函数		5
+functionally dependent	函数依赖		7
+identifier	标识符		1
+inner join	内连接		8
+join	连接		3
+junction table	连接表		7
+LEFT OUTER JOIN	左外连接		10
+many-to-many	多对多		7
+natural join	自然连接		8
+non-updatable view	不可更新视图		11
+noncorrelated subquery	非相关子查询		9
+normalization	规范化		1
+NULL	NULL		1
+one-to-many	一对多		7
+one-to-one	一对一		7
+outer join	外连接		8
+parent key	父键		7
+parent table	父表		7
+partial functional dependency	部分函数依赖		7
+Primary Key	主键		4
+query	查询		1
+RIGHT OUTER JOIN	右外连接		10
+role	角色		12
+rollback	回滚		11
+scalar value	标量值		9
+schema	模式		7
+second normal form	第二范式		7
+self-join	自连接		10
+self-referencing foreign key	自引用外键		10
+SQL	SQL		1
+storage engine	存储引擎		11
+subquery	子查询		9
+third normal form	第三范式		7
+transaction	事务		11
+transaction log	事务日志		11
+transitive dependency	传递依赖		7
+trigger	触发器		7
+union	并集		10
+updatable view	可更新视图		11
+view	视图		11
+virtual table	虚拟表		11

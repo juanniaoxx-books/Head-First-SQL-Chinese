@@ -1,0 +1,142 @@
+# ---------------------------------------------------------------------------
+# 深入浅出 SQL · 中文译注 —— MkDocs + Material
+# 章节页、目录、术语表由 scripts/build_site.py 生成；nav 会自动写入标记区间
+# ---------------------------------------------------------------------------
+site_name: 深入浅出 SQL
+site_url: https://juanniaoxx-books.github.io/Head-First-SQL-Chinese/
+site_description: "Head First SQL · 中文译注"
+site_author: Lynn Beighley
+copyright: 译文仅供学习交流 · 原书版权归原作者与出版方所有
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: zh
+  font: false
+  favicon: assets/favicon.svg
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+      separator: '[\s\-\.，。；：、！？（）《》]+'
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      title: 本页目录
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      pygments_lang_class: true
+      anchor_linenums: false
+  - pymdownx.inlinehilite
+  - pymdownx.arithmatex:
+      generic: true
+
+not_in_nav: |
+  /index.md
+  /contents.md
+
+# NAV:START
+nav:
+  - 第 1 章　数据和表: chapters/ch01.md
+  - 第 2 章　SELECT 语句: chapters/ch02.md
+  - 第 3 章　DELETE 与 UPDATE: chapters/ch03.md
+  - 第 4 章　聪明的表设计: chapters/ch04.md
+  - 第 5 章　ALTER: chapters/ch05.md
+  - 第 6 章　高级 SELECT: chapters/ch06.md
+  - 第 7 章　多表数据库设计: chapters/ch07.md
+  - 第 8 章　连接与多表操作: chapters/ch08.md
+  - 第 9 章　子查询: chapters/ch09.md
+  - 第 10 章　外连接、自连接与并集: chapters/ch10.md
+  - 第 11 章　约束、视图与事务: chapters/ch11.md
+  - 第 12 章　安全性: chapters/ch12.md
+  - 附录:
+      - 术语表: glossary.md
+      - 关于本书: about.md
+# NAV:END
+
+extra:
+  generator: false
+  homepage: .
+  repo: https://github.com/juanniaoxx-books/Head-First-SQL-Chinese
+  # BOOKNAV:START
+  booknav:
+    - text: 首页
+      link: .
+    - text: 目录
+      link: contents/
+    - text: 章节
+      children:
+        - text: 第 1 章　数据和表
+          link: chapters/ch01/
+        - text: 第 2 章　SELECT 语句
+          link: chapters/ch02/
+        - text: 第 3 章　DELETE 与 UPDATE
+          link: chapters/ch03/
+        - text: 第 4 章　聪明的表设计
+          link: chapters/ch04/
+        - text: 第 5 章　ALTER
+          link: chapters/ch05/
+        - text: 第 6 章　高级 SELECT
+          link: chapters/ch06/
+        - text: 第 7 章　多表数据库设计
+          link: chapters/ch07/
+        - text: 第 8 章　连接与多表操作
+          link: chapters/ch08/
+        - text: 第 9 章　子查询
+          link: chapters/ch09/
+        - text: 第 10 章　外连接、自连接与并集
+          link: chapters/ch10/
+        - text: 第 11 章　约束、视图与事务
+          link: chapters/ch11/
+        - text: 第 12 章　安全性
+          link: chapters/ch12/
+    - text: 附录
+      children:
+        - text: 术语表
+          link: glossary/
+        - text: 关于本书
+          link: about/
+# BOOKNAV:END
+
+extra_css:
+  - assets/css/book.css
+
+extra_javascript:
+  - assets/js/book.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
